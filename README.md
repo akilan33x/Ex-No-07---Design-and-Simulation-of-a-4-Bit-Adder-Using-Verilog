@@ -12,7 +12,7 @@ The aim is to design and simulate a **4-bit Adder** using **Verilog HDL** and ve
 - Minimum **4GB RAM** and a **multi-core processor**
 
 ---
-
+a
 ## Procedure
 
 ### 1. Writing Verilog Code:
@@ -96,9 +96,12 @@ endmodule
 
 
 ## Simulation Results
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/d4e4b862-de12-400d-9277-2f0f6934cc83" />
+
 
 
 ### Simulation Waveforms
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/61c4610e-3788-427f-9634-8ccfc42e591d" />
 
 
 
